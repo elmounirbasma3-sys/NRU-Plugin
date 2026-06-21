@@ -1,0 +1,15 @@
+[general]
+name=NRU Generator
+qgisMinimumVersion=3.0
+description=Generateur de la Note de Renseignements Urbanistiques conforme au Decret 2-13-424
+version=1.0
+author= Basma EL MOUNIR 
+about=Plugin QGIS pour generer automatiquement la NRU (modeles NRU-1, NRU-2, NRU-3).
+tracker=https://github.com/nru-plugin/issues
+repository=https://github.com/nru-plugin
+hasProcessingProvider=no
+tags=urbanisme,NRU,Casablanca,PyQGIS
+category=Vector
+icon=icons/icon.png
+experimental=False
+deprecated=False
